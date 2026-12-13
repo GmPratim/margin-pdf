@@ -2,6 +2,8 @@
 
 Margin is a native PDF reader and annotation app for macOS 14 and later. It runs locally on Apple Silicon and Intel Macs.
 
+[Download Margin 1.5.1 for macOS (.dmg)](https://github.com/GmPratim/margin-pdf/releases/download/v1.5.1/Margin-1.5.1.dmg)
+
 ![Margin welcome screen](docs/images/welcome.png)
 
 ## Features
@@ -60,7 +62,7 @@ The build uses a local ad hoc signature. Apple has not notarized it, so macOS ma
 | ⌘O / ⌘S / ⇧⌘S | Open PDFs / save / save as |
 | ⌘F / ⌘G / ⇧⌘G | Find / next / previous |
 | ⌘0 / ⌘= / ⌘− | Fit page / zoom in / zoom out |
-| ⌃⌘S / ⌥⌘C | Toggle the left sidebar / comments panel |
+| ⌃⌘S / ⌥⌘C | Toggle the left sidebar/comments panel |
 | ⌘, | Set annotation privacy and optional display name |
 
 Click the PDF before using single-key shortcuts. Finish inline edits with Done and post replies before closing. Double-click a note to read or change its full contents. Resize small text boxes to reveal clipped lines. Select a callout with A to move the tip, bend or box.
