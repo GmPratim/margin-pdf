@@ -12,7 +12,7 @@ Margin is a native PDF reader and annotation app for macOS 14 and later. It runs
 - Draw with a pressure-sensitive pen or a marker, add editable text and attach comments or replies.
 - Open multiple PDFs in detachable tabs, search documents, rotate pages and save annotated copies locally.
 
-![Marker settings and color palette](docs/images/marker.png)
+![Marker settings and color palette](docs/images/appShowcase.gif)
 
 ## Install and annotate
 
