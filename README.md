@@ -4,6 +4,8 @@ Margin is a native PDF reader and annotation app for macOS 14 and later. It runs
 
 [Download Margin 1.5.1 for macOS (.dmg)](https://github.com/GmPratim/margin-pdf/releases/download/v1.5.1/Margin-1.5.1.dmg)
 
+Try the hosted version: [margin-pdf-web-version.vercel.app](https://margin-pdf-web-version.vercel.app)
+
 ![Margin welcome screen](docs/images/welcome.png)
 
 ## Features
